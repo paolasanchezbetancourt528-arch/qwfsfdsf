@@ -1,0 +1,13 @@
+BIBLIOTECA DE PROMPTS - APP ANDROID NATIVA (Kotlin + Jetpack Compose, sin WebView)
+
+COMPILAR EN GITHUB
+1. Crea un repositorio y sube el contenido de esta carpeta.
+2. IMPORTANTE: la carpeta oculta .github no siempre se sube al arrastrar.
+   Crea a mano el archivo  .github/workflows/build.yml  con el contenido que te di en el chat.
+3. Ve a Actions > "Compilar app Android" > Run workflow.
+4. Descarga el artefacto "Biblioteca-de-prompts-Android" y dentro esta el .apk (debug, instalable).
+   Si falla, copia el registro (log) del paso "Compilar APK" y pasamelo para corregirlo.
+
+SINCRONIZAR CON EL PC POR CABLE
+Ajustes > Sincronizar por cable. Deja la pantalla abierta; el PIN de 6 cifras se escribe en la app de PC.
+El permiso de Internet solo se usa para un puerto local (127.0.0.1) del telefono; no sale a la red.

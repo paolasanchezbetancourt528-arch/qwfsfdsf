@@ -1,0 +1,6 @@
+<resources>
+    <color name="widget_bg">#F4F1FF</color>
+    <color name="widget_text">#1D1B20</color>
+    <color name="widget_chip">#FFFFFF</color>
+    <color name="icon_bg">#5B3DF5</color>
+</resources>
